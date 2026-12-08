@@ -30,9 +30,9 @@ insumos y quiénes**. Salieron el resumen de gasto, «Lotes y núcleos», el inv
 traslados, por aceptar) y los jornales y su valor: eso se lleva en la intranet. El título BODEGA ya no
 aparece en la entrada.
 
-Migración de la base: `Intranet-AE/docs/sql/migration_campo_registro_v2.sql`. **La app funciona sin
-ella**: llama primero `campo_datos_v2` / `campo_guardar_registro_v2` y, si no existen, usa las de
-siempre y escribe quiénes trabajaron y los insumos «otro» en la nota del registro.
+Migración de la base: `Intranet-AE/docs/sql/migration_campo_registro_v2.sql`, **corrida el 2026-11-24**
+(verificado el 2026-12-08). La app llama primero `campo_datos_v2` / `campo_guardar_registro_v2` y, si no
+existieran, usa las de siempre y escribe quiénes trabajaron y los insumos «otro» en la nota del registro.
 
 ## Cómo se entra: una sola vez
 
